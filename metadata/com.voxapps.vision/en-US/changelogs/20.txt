@@ -1,0 +1,5 @@
+- fix: the start screen names a connection only in a build that downloads its libraries
+- fix: faults in core: ipc, services, voxconnect, recordflow, logging and the build helpers
+- fix: OpenCV auto-compile and daemon JDK explicit; strict guards in common.sh and the OpenCV build
+- refactor: convention plugin owns release signing and each app's release wiring
+- refactor: convention plugin owns the DLC staging task; full-mode pairing covers libllama
