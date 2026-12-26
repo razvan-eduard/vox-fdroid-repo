@@ -1,0 +1,2 @@
+- fix: faults in core: ipc, services, voxconnect, recordflow, logging and the build helpers
+- refactor: convention plugin owns release signing and each app's release wiring
