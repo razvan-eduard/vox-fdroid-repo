@@ -1,0 +1,3 @@
+- fix: faults in core: ipc, services, voxconnect, recordflow, logging and the build helpers
+- fix: dead code and config removed; shipped-schema copy drops deleted schemas; cleanGit.sh removed
+- refactor: convention plugin owns release signing and each app's release wiring
