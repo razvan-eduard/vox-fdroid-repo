@@ -1,0 +1,5 @@
+- fix: the start screen names a connection only in a build that downloads its libraries
+- fix: faults in core: ipc, services, voxconnect, recordflow, logging and the build helpers
+- fix: dead code and config removed; shipped-schema copy drops deleted schemas; cleanGit.sh removed
+- refactor: convention plugin owns release signing and each app's release wiring
+- refactor: both native build pins through vox, from Gradle and the Commander release
